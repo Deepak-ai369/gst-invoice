@@ -1,0 +1,9 @@
+{
+  "seller_state": "Uttarakhand",
+  "place_of_supply": "Karnataka",
+  "items": [
+    {"description": "annual plan", "qty": 1, "unit_price_paise": 499900, "gst_rate": 18},
+    {"description": "onboarding", "qty": 2, "unit_price_paise": 75000, "gst_rate": 18},
+    {"description": "printed manual", "qty": 3, "unit_price_paise": 45000, "gst_rate": 5}
+  ]
+}
